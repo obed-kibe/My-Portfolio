@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORTFOLIO</title>
+    <script src="https://kit.fontawesome.com/0ad8679b11.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="./Styles.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <div class="nav-container">
+            <div class="burger" id="burger">
+                <i class="fa-solid fa-bars-staggered"></i>
+            </div>
+            <div class="close" id="close">
+                <i class="fa-solid fa-square-xmark"></i>
+            </div>
+
+            <div class="logo" id="logo">
+                <img src="./Images/download (1).jpg" alt="logo">
+            </div>
+
+            <ul class="nav-links" id="Navlinks">
+                <li><a href="#logo"><i class="fa-solid fa-house-user"></i> HOME</a></li>
+                <li><a href="#ABOUT"><i class="fa-solid fa-circle-info"></i> ABOUT</a></li>
+                <li><a href="#CONTACTS"><i class="fa-solid fa-address-book"></i> CONTACTS</a></li>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <main>
+  <section id="welcome" style="flex: 1; padding-right: 20px;">
+  </section>
+
+  <section id="welcome">
+        <div class="intro">
+            <h1>OBED NJOROGE KIBE</h1>
+            <p>My name is Obed Njoroge Kibe, and I am a passionate young programmer with a background in Electrical and Electronics. I enjoy solving problems through code and continuously seek opportunities to grow and improve in the tech space.</p>
+            <p>I am participating in the Teach2Give 3-month cohort program, where I am building hands-on experience, sharpening my programming skills, and collaborating on real-world projects.
+                My journey combines a strong foundation in hardware with a growing expertise in software development — giving me a unique edge in tackling both technical and creative challenges.
+                I'm excited to share my work with you. Welcome to my portfolio.</p>
+            <p>I specialize in building responsive and interactive websites using modern web technologies like HTML, CSS, JavaScript, and React. I aim to create web experiences that are not only functional but also visually appealing and accessible across all devices.<br><br>
+                Whether it’s designing clean user interfaces or writing efficient code, I’m focused on delivering high-quality web solutions that meet user needs.
+            </p>
+
+            <div class="explore">
+                <button class="btn">Learn More</button>
+                <button class="btn">About</button>
+            </div>
+
+            <div class="social-media">
+                <ul>
+                    <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-x-twitter"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-square-instagram"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-linkedin"></i></a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="my-image">
+            <img src="./Images/WhatsApp Image 2025-09-19 at 09.04.25_314b97b3.jpg" alt="an image of myself">
+        </div>
+    </section>
+    
+</main>
+
+<footer id="bottom-info">
+  <div id="CONTACTS">
+    <h2>Contact Me</h2>
+    <p>Email: kibeobed22@gmail.com</p>
+    <p>Phone: 0745132392</p>
+    <p>LinkedIn: <a href="www.linkedin.com/in/obed-kibe" target="_blank">linkedin.com/in/yourprofile</a></p>
+     <div class="social-media">
+    <a href="https://www.facebook.com/share/19vfGeUnrP/" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+    <a href="https://x.com/shi_k_?t=PFbsRD43vrRdqaDL-hwmfd_zTA&s=09" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+    <a href="https://www.instagram.com/njorogewakiffe?igsh=anRyamIzaHd4eGdq" target="_blank"><i class="fa-brands fa-square-instagram"></i></a>
+    <a href="https://www.linkedin.com/in/obed-kibe?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+  </div>
+  </div>
+
+  <div id="ABOUT">
+    <h2>About Me</h2>
+    <p>
+      I'm a passionate programmer with a strong foundation in Electrical and Electronics engineering, now focused on creating clean, responsive, and user-friendly web applications. I love solving complex problems with code and continuously improving my skills to build innovative solutions that make a difference.
+    </p>
+  </div>
+</footer>
+
+<script>
+  const burger = document.getElementById('burger');
+  const close = document.getElementById('close');
+  const navLinks = document.getElementById('Navlinks');
+
+  burger.addEventListener('click', () => {
+    navLinks.classList.add('show');
+    close.classList.add('show');
+    burger.classList.add('hide');
+  });
+
+  close.addEventListener('click', () => {
+    navLinks.classList.remove('show');
+    close.classList.remove('show');
+    burger.classList.remove('hide');
+  });
+
+</script>
+
+</body>
+</html>
